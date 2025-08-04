@@ -1,0 +1,13 @@
+type LiquidationCall @entity(immutable: true) {
+  id: ID!
+  collateralAsset: Bytes!
+  debtAsset: Bytes!
+  user: Bytes!
+  debtToCover: BigInt!
+  liquidatedCollateralAmount: BigInt!
+  liquidator: Bytes!
+  receiveAToken: Boolean!
+  blockNumber: BigInt!
+  blockTimestamp: BigInt!
+  transactionHash: Bytes!
+}
